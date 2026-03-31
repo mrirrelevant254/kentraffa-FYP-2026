@@ -1,0 +1,18 @@
+{
+  "fixed": {
+    "mode": "Fixed-Time",
+    "avg_wait": 5.72,
+    "max_queue": 25,
+    "avg_queue": 11.79
+  },
+  "adaptive": {
+    "mode": "KenTraffa Adaptive",
+    "avg_wait": 3.18,
+    "max_queue": 24,
+    "avg_queue": 8.72
+  },
+  "improvements": {
+    "wait_improvement": 44.4,
+    "queue_improvement": 26.0
+  }
+}

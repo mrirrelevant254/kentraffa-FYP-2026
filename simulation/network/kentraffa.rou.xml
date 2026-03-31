@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+    <vType id="car"     accel="2.6" decel="4.5" length="4.5" maxSpeed="13.89" sigma="0.5"/>
+    <vType id="matatu"  accel="2.0" decel="4.0" length="7.0" maxSpeed="11.11" sigma="0.6"/>
+    <vType id="bodaboda" accel="3.0" decel="5.0" length="2.0" maxSpeed="12.00" sigma="0.7"/>
+    <vType id="truck"   accel="1.5" decel="3.5" length="10.0" maxSpeed="9.72"  sigma="0.4"/>
+
+    <!-- NORTH approach - heavy flow -->
+    <flow id="N_car"      type="car"      from="N2C" to="C2S" begin="0" end="3600" vehsPerHour="300"/>
+    <flow id="N_matatu"   type="matatu"   from="N2C" to="C2S" begin="0" end="3600" vehsPerHour="120"/>
+    <flow id="N_boda"     type="bodaboda" from="N2C" to="C2E" begin="0" end="3600" vehsPerHour="200"/>
+
+    <!-- SOUTH approach - heavy flow -->
+    <flow id="S_car"      type="car"      from="S2C" to="C2N" begin="0" end="3600" vehsPerHour="280"/>
+    <flow id="S_matatu"   type="matatu"   from="S2C" to="C2N" begin="0" end="3600" vehsPerHour="100"/>
+    <flow id="S_boda"     type="bodaboda" from="S2C" to="C2W" begin="0" end="3600" vehsPerHour="180"/>
+
+    <!-- EAST approach - medium flow -->
+    <flow id="E_car"      type="car"      from="E2C" to="C2W" begin="0" end="3600" vehsPerHour="180"/>
+    <flow id="E_matatu"   type="matatu"   from="E2C" to="C2W" begin="0" end="3600" vehsPerHour="80"/>
+    <flow id="E_boda"     type="bodaboda" from="E2C" to="C2N" begin="0" end="3600" vehsPerHour="150"/>
+    <flow id="E_truck"    type="truck"    from="E2C" to="C2W" begin="0" end="3600" vehsPerHour="40"/>
+
+    <!-- WEST approach - medium flow -->
+    <flow id="W_car"      type="car"      from="W2C" to="C2E" begin="0" end="3600" vehsPerHour="160"/>
+    <flow id="W_matatu"   type="matatu"   from="W2C" to="C2E" begin="0" end="3600" vehsPerHour="70"/>
+    <flow id="W_boda"     type="bodaboda" from="W2C" to="C2S" begin="0" end="3600" vehsPerHour="130"/>
+    <flow id="W_truck"    type="truck"    from="W2C" to="C2E" begin="0" end="3600" vehsPerHour="30"/>
+</routes>

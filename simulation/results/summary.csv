@@ -1,0 +1,3 @@
+Mode,Avg_Wait_s,Avg_Queue,Max_Queue
+Fixed-Time,5.72,11.79,25
+KenTraffa Adaptive,3.18,8.72,24
