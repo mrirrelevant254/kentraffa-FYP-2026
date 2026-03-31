@@ -7,6 +7,7 @@ data/raw/
 .env
 runs/
 *.egg-info/
+simulation/results/
 dist/
 build/
 .ipynb_checkpoints/
